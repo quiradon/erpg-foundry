@@ -1,0 +1,25 @@
+{
+  "id": "erpg-foundry",
+  "title": "eRPG",
+  "description": "Opens eRPG inside Foundry VTT with embedded login pairing.",
+  "version": "0.1.0",
+  "compatibility": {
+    "minimum": "12",
+    "verified": "14"
+  },
+  "authors": [
+    {
+      "name": "eRPG",
+      "url": "https://erpg.app"
+    }
+  ],
+  "esmodules": [
+    "scripts/main.js"
+  ],
+  "styles": [
+    "styles/erpg-foundry.css"
+  ],
+  "url": "https://github.com/arkanus-app/erpg-foundry",
+  "manifest": "https://github.com/arkanus-app/erpg-foundry/releases/latest/download/module.json",
+  "download": "https://github.com/arkanus-app/erpg-foundry/releases/download/v0.1.0/erpg-foundry.zip"
+}
